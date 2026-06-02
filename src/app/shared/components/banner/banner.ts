@@ -1,4 +1,4 @@
-import { Component, Input, input } from '@angular/core';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-banner',
@@ -8,6 +8,6 @@ import { Component, Input, input } from '@angular/core';
 })
 export class Banner {
 
-@Input() src: string ='';
+  @Input() src: string = '';
 
 }

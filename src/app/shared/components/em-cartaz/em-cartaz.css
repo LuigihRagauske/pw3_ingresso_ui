@@ -7,3 +7,9 @@
 	  margin-bottom: 24px;
 	  font-size: 24px;
 	}
+	
+.card-wrapper {
+  display: flex;
+  flex-wrap: wrap; /* permite quebrar linha */
+  gap: 16px; /* espaço entre os cards */
+}

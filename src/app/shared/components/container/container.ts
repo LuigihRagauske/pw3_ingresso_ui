@@ -1,9 +1,8 @@
 import { Component } from '@angular/core';
-import { ɵEmptyOutletComponent } from "@angular/router";
 
 @Component({
   selector: 'app-container',
-  imports: [ɵEmptyOutletComponent],
+  imports: [],
   templateUrl: './container.html',
   styleUrl: './container.css',
 })
